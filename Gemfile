@@ -75,7 +75,7 @@ group(:extra) do
     gem "msgpack-jruby", :require => false
   else
     gem "sqlite3", '2.9.6', :require => false
-    gem "msgpack", '1.8.2', :require => false
+    gem "msgpack", '1.8.7', :require => false
   end
 end
 
